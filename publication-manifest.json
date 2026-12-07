@@ -7,24 +7,29 @@
       "sha256": "d520b7996bc43eb3cbbd74415037e97bd5dce7e8629653b6b43c217d1c00bd65"
     },
     {
+      "path": ".gitignore",
+      "bytes": 23,
+      "sha256": "28a084a0c97fdfc307c7772f4bc7da7e04dc7ea431060add8c27f07cb5f1d2a5"
+    },
+    {
       "path": "PROTOCOL.md",
       "bytes": 3242,
       "sha256": "2c0c817c24944b0606ec73859f0bcecbc8c82223a7c4e833c658f384486fe1ca"
     },
     {
       "path": "QUALITY.md",
-      "bytes": 2067,
-      "sha256": "62ce3471f5e9f6044832c901fa9da2979ebbef7a4b26c596fb7ae40c51882bdd"
+      "bytes": 2089,
+      "sha256": "28407356a86ad847038fc4410177998834d846d19d6631c23acf6bb3964c99a2"
     },
     {
       "path": "README.md",
-      "bytes": 2722,
-      "sha256": "b8761e21b19fad3d1ae17b335e68388a9284b6a3ad46e6939eee0d299c6fd0be"
+      "bytes": 2733,
+      "sha256": "0e23705c7ca7675bbfdcb1e2b19a513fb2a741ffa85de4a442139d0e81cc2dc1"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 1805,
-      "sha256": "7e066a4da807f269a4399b375e8f46e7a8c1e782b4012b30bd69cdfeaae5590d"
+      "bytes": 1818,
+      "sha256": "39d5c264da77582ef46cb0c3547f0b300271a1f05edcb303393e19b644dc501a"
     },
     {
       "path": "build.py",
