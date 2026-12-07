@@ -1,0 +1,67 @@
+{
+  "nodes": [
+    "A",
+    "B",
+    "C"
+  ],
+  "edges": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "B",
+      "A"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "C",
+      "A"
+    ],
+    [
+      "C",
+      "B"
+    ]
+  ],
+  "edge_values": [
+    0,
+    1,
+    -1
+  ],
+  "enumeration": "lexicographic product of edge_values; graph id is one-based index",
+  "endpoint_pairs": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "B",
+      "A"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "C",
+      "A"
+    ],
+    [
+      "C",
+      "B"
+    ]
+  ],
+  "cohort_graphs": 729,
+  "cohort_pairs": 4374
+}
