@@ -1,0 +1,100 @@
+{
+  "scope": "Reviewed original code, finite authored graph data, source links and website; excludes private acquisition, screenshots, correspondence and execution history",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1119,
+      "sha256": "d520b7996bc43eb3cbbd74415037e97bd5dce7e8629653b6b43c217d1c00bd65"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 3242,
+      "sha256": "2c0c817c24944b0606ec73859f0bcecbc8c82223a7c4e833c658f384486fe1ca"
+    },
+    {
+      "path": "QUALITY.md",
+      "bytes": 2067,
+      "sha256": "62ce3471f5e9f6044832c901fa9da2979ebbef7a4b26c596fb7ae40c51882bdd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2722,
+      "sha256": "b8761e21b19fad3d1ae17b335e68388a9284b6a3ad46e6939eee0d299c6fd0be"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 1805,
+      "sha256": "7e066a4da807f269a4399b375e8f46e7a8c1e782b4012b30bd69cdfeaae5590d"
+    },
+    {
+      "path": "build.py",
+      "bytes": 825,
+      "sha256": "55a2e0d56ecc012ca83af273bd5561521df9e9210f2fd20795df58291eed90aa"
+    },
+    {
+      "path": "check.py",
+      "bytes": 5300,
+      "sha256": "b970428dbd6176cf159624626b6131b2917f99e79a314e2a3b62d631e97f6e82"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 209,
+      "sha256": "359da51f6b00bebd36dbece327377bd86d9b3ee3f40c67be7933c9130726b057"
+    },
+    {
+      "path": "inputs.json",
+      "bytes": 677,
+      "sha256": "9ac68214209a698255c12613f6536f4d7ac897d0486de5df315831d46c95c128"
+    },
+    {
+      "path": "prospective-seal.sha256",
+      "bytes": 156,
+      "sha256": "e04b73b0bbd8023dcb8a1762c33652b7408b45dceacd1b33882b692084e916eb"
+    },
+    {
+      "path": "results/independent-check.json",
+      "bytes": 582,
+      "sha256": "2c09ab76f01da9c8020835f44c545b2368c314eead167f10b58fa77dc75bdeba"
+    },
+    {
+      "path": "results/study.json",
+      "bytes": 642857,
+      "sha256": "3a9f65668233f3770b9c036a58ae7c3dbc795d038842cebc5b5e67632645146c"
+    },
+    {
+      "path": "run.py",
+      "bytes": 3366,
+      "sha256": "f5b75a55d5fa3fc76ce53f7590bd23bf2ea051a69f35dd70dc31cf508bab66fb"
+    },
+    {
+      "path": "wait_for_artifact.py",
+      "bytes": 882,
+      "sha256": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b"
+    },
+    {
+      "path": "website/404.html",
+      "bytes": 254,
+      "sha256": "af2a985bea130847745f29b60b9b9835d30a680312555f41c5598c3db3ddaa86"
+    },
+    {
+      "path": "website/app.7c4cfdd2438882a1.js",
+      "bytes": 8247,
+      "sha256": "7c4cfdd2438882a1a0cabfdec408d8631e3a8aa149cf162584fdd9fca0c5faa0"
+    },
+    {
+      "path": "website/app.js",
+      "bytes": 8247,
+      "sha256": "7c4cfdd2438882a1a0cabfdec408d8631e3a8aa149cf162584fdd9fca0c5faa0"
+    },
+    {
+      "path": "website/index.html",
+      "bytes": 13525,
+      "sha256": "f02e9c9b77e1df1461746dfc6b55ee5e4a4bbc6c0bc4d17a677c88a0ebf0d3a7"
+    },
+    {
+      "path": "website/study.json",
+      "bytes": 642857,
+      "sha256": "3a9f65668233f3770b9c036a58ae7c3dbc795d038842cebc5b5e67632645146c"
+    }
+  ]
+}
