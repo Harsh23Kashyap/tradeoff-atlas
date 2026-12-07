@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "pairs": 4374,
+    "no_recorded_route": 810,
+    "baseline_hides_sign": 2532,
+    "simple_paths_miss_sign": 1884,
+    "graphs_with_both_signs": 494,
+    "graphs_with_cycle_added_sign": 442,
+    "single_sign": 1032,
+    "both_signs": 2532,
+    "graphs": 729,
+    "max_witness_edges": 5
+  },
+  "corruptions_rejected": [
+    "missing_pair",
+    "flipped_outcome",
+    "invalid_witness"
+  ],
+  "source_sha256": "3a9f65668233f3770b9c036a58ae7c3dbc795d038842cebc5b5e67632645146c",
+  "scope": "Separately implemented same-author numerical check; no external review"
+}
